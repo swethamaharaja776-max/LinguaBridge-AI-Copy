@@ -1,0 +1,6 @@
+{
+  "name": "LinguaBridge AI",
+  "description": "Break Language Barriers. Connect the World. All-in-one multilingual AI platform for text, voice, document, image OCR, and subtitle translation, custom glossaries, writing assistance, dictionary lookup, and language learning.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
